@@ -286,6 +286,15 @@ footer .flinks a:hover{color:var(--gold)}
 .pf-info{padding:18px 20px 20px}
 .pf-genre{font-size:.64rem;letter-spacing:.07em;text-transform:uppercase;color:var(--leaf2);font-weight:600}
 .pf-name{font-family:var(--f-disp);font-size:1.05rem;color:#fff;margin-top:7px;text-transform:uppercase}
+/* a card with two links: the store link covers the whole card, the
+   "Play in browser" link sits above it. Links cannot nest, so these
+   cards are a div holding both instead of one big <a>. */
+.pf-cover{position:absolute;inset:0;z-index:1;border-radius:inherit}
+.pf-play{position:relative;z-index:2;display:inline-flex;align-items:center;gap:7px;margin-top:12px;
+  font-weight:600;font-size:.76rem;color:var(--gold);border:2px solid rgba(251,191,36,.4);
+  padding:5px 13px;border-radius:999px;transition:background .2s,color .2s,border-color .2s}
+.pf-play:hover{background:var(--gold);border-color:var(--gold);color:#3a2a06}
+.pf-play svg{width:12px;height:12px;fill:currentColor}
 
 /* service card as link */
 a.card{text-decoration:none;color:inherit;display:block}
@@ -1604,24 +1613,27 @@ a.card:hover .card-link{gap:12px}
       <a class="pf-pill" href="portfolio.html#console">Console</a>
     </div>
     <div class="pf-grid">
-      <a class="pf-card" href="https://play.google.com/store/apps/details?id=com.ttt.fortressmerge" target="_blank" rel="noopener">
+      <div class="pf-card">
+        <a class="pf-cover" href="https://play.google.com/store/apps/details?id=com.ttt.fortressmerge" target="_blank" rel="noopener" aria-label="Fortress Merge on Google Play"></a>
         <img width="688" height="387" class="pf-shot" src="images/game1.webp" alt="Fortress Merge" loading="lazy">
         <img width="108" height="108" class="pf-icon" src="images/icon1.webp" alt="" loading="lazy">
         <span class="pf-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        <div class="pf-info"><div class="pf-genre">Survival · PC / Mobile / Web / Console · Full Development</div><div class="pf-name">Fortress Merge</div></div>
-      </a>
-      <a class="pf-card" href="https://play.google.com/store/apps/details?id=com.derwinstudio.golforbit" target="_blank" rel="noopener">
+        <div class="pf-info"><div class="pf-genre">Survival · PC / Mobile / Web / Console · Full Development</div><div class="pf-name">Fortress Merge</div><a class="pf-play" href="https://games.factorialstudio.com/play/fortress-merge" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play in browser</a></div>
+      </div>
+      <div class="pf-card">
+        <a class="pf-cover" href="https://play.google.com/store/apps/details?id=com.derwinstudio.golforbit" target="_blank" rel="noopener" aria-label="Golf Orbit on Google Play"></a>
         <img width="688" height="412" class="pf-shot" src="images/game2.webp" alt="Golf Orbit" loading="lazy">
         <img width="108" height="108" class="pf-icon" src="images/icon2.webp" alt="" loading="lazy">
         <span class="pf-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        <div class="pf-info"><div class="pf-genre">Sport · PC / Mobile / Web / Console · Published</div><div class="pf-name">Golf Orbit</div></div>
-      </a>
-      <a class="pf-card" href="https://play.google.com/store/apps/details?id=com.superfunsoft.thelegendoffireball" target="_blank" rel="noopener">
+        <div class="pf-info"><div class="pf-genre">Sport · PC / Mobile / Web / Console · Published</div><div class="pf-name">Golf Orbit</div><a class="pf-play" href="https://games.factorialstudio.com/play/golf-orbit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play in browser</a></div>
+      </div>
+      <div class="pf-card">
+        <a class="pf-cover" href="https://play.google.com/store/apps/details?id=com.superfunsoft.thelegendoffireball" target="_blank" rel="noopener" aria-label="The Legend of Fireball on Google Play"></a>
         <img width="688" height="387" class="pf-shot" src="images/game3.webp" alt="The Legend of Fireball" loading="lazy">
         <img width="108" height="108" class="pf-icon" src="images/icon3.webp" alt="" loading="lazy">
         <span class="pf-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        <div class="pf-info"><div class="pf-genre">Simulation · WebGL · Web / Console · QA Services</div><div class="pf-name">The Legend of Fireball</div></div>
-      </a>
+        <div class="pf-info"><div class="pf-genre">Simulation · WebGL · Web / Console · QA Services</div><div class="pf-name">The Legend of Fireball</div><a class="pf-play" href="https://games.factorialstudio.com/play/legend-of-fireball" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play in browser</a></div>
+      </div>
       <a class="pf-card" href="https://play.google.com/store/apps/details?id=com.qoni.guesstheiranswer" target="_blank" rel="noopener">
         <img width="688" height="336" class="pf-shot" src="images/game4.webp" alt="Guess The Quiz" loading="lazy">
         <img width="108" height="108" class="pf-icon" src="images/icon4.webp" alt="" loading="lazy">

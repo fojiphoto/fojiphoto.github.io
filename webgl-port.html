@@ -131,14 +131,24 @@ footer{background:var(--ink);border-top:2px solid rgba(124,179,66,.18);padding:4
 footer .fl{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
 footer .fl a{color:var(--muted);font-weight:500;font-size:.84rem}footer .fl a:hover{color:var(--gold)}footer p{color:var(--muted);font-size:.82rem}
 
+/* related reading, same card links as the other service pages (assets/site.css) */
+.rel{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.rel a{background:rgba(255,255,255,.05);border:2px solid rgba(163,217,119,.2);border-radius:16px;
+  padding:16px 18px;font-weight:600;font-size:.9rem;color:var(--text);transition:all .2s;
+  display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rel a:hover{border-color:var(--gold);color:#fff;transform:translateY(-3px)}
+.rel a svg{width:15px;height:15px;color:var(--gold);flex:none}
+
 @media (max-width:1000px){
   .hero-grid,.split,.vs{grid-template-columns:1fr;gap:34px}
   .cards3{grid-template-columns:1fr 1fr}
+  .rel{grid-template-columns:1fr 1fr}
   .logos{grid-template-columns:repeat(4,1fr)}
   .nav-back{display:none}
 }
 @media (max-width:600px){
   .cards3{grid-template-columns:1fr}.logos{grid-template-columns:repeat(3,1fr)}
+  .rel{grid-template-columns:1fr}
   .step{flex-direction:column;gap:8px}.hero{padding-top:118px}
   nav{padding:12px 16px}
   .logo img{width:34px;height:34px}.logo b{font-size:.9rem}
@@ -603,6 +613,18 @@ footer .fl a{color:var(--muted);font-weight:500;font-size:.84rem}footer .fl a:ho
       <div class="fq"><h4>My game is huge. Is it even portable?</h4><p>Sometimes the honest answer is "not without cutting scope", and we'll tell you that in the assessment rather than take the project and discover it later.</p></div>
       <div class="fq"><h4>How does the money work on portals?</h4><p>Most run an ad revenue share, some pay licensing for exclusivity. Terms vary per portal, and we'll walk you through which ones suit your game.</p></div>
       <div class="fq"><h4>How long does a port take?</h4><p>It depends entirely on how the project was built. The assessment gives you a real number instead of a guess — that's the point of it.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED READING -->
+<section class="section" style="padding-top:60px;padding-bottom:60px">
+  <div class="wrap">
+    <div class="eyebrow">Related Reading</div>
+    <div class="rel">
+      <a href="https://games.factorialstudio.com/blog/unity-webgl-stuck-on-loading-screen" target="_blank" rel="noopener">Unity WebGL Stuck on the Loading Screen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://games.factorialstudio.com/blog/publish-unity-webgl-game-on-web-portals" target="_blank" rel="noopener">Publishing a Unity WebGL Game on Web Portals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://games.factorialstudio.com/category/puzzle" target="_blank" rel="noopener">Puzzle Games to Play in the Browser <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
